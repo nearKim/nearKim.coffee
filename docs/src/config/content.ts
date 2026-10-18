@@ -28,6 +28,8 @@ export const bioLead =
 
 export const bioInterest =
   'My research focuses on testing and validating AI-generated software changes. I am interested in programming languages, program analysis, and software security.';
+export const bioVision =
+  'I envision trustworthy AI rearchitecting the very mechanics of human collaboration across the enterprise, expanding what people can imagine, create, and achieve together.';
 
 /** Career sentence wraps `companyName` / `companyUrl` as a link. */
 export const bioCareerLead =

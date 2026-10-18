@@ -24,6 +24,7 @@ import {
   description,
   bioLead,
   bioInterest,
+  bioVision,
   bioCareerLead,
   companyName,
   companyUrl,
@@ -186,6 +187,7 @@ export default function Home(): ReactNode {
                 .
               </p>
               <p className={styles.bio}>{bioInterest}</p>
+              <p className={styles.bio}>{bioVision}</p>
               <p className={styles.bio}>
                 {bioCareerLead}{' '}
                 <a href={companyUrl} target="_blank" rel="noopener noreferrer">
