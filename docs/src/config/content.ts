@@ -75,13 +75,15 @@ export const research = [
 export const teaching = [
   {
     title: 'Teaching Assistant',
+    date: 'Fall 2026',
     description:
-      'COMS E6998-019: Designing Production Agentic Systems, Columbia University. Fall 2026.',
+      'COMS E6998-019: Designing Production Agentic Systems, Columbia University.',
   },
   {
     title: 'Research Mentor',
+    date: 'April 2026 – Present',
     description:
-      'I mentor two high school students contributing to my research project. April 2026 to present.',
+      'I mentor two high school students contributing to my research project.',
   },
 ];
 export const industry = [

@@ -277,6 +277,23 @@
   margin: 0;
 }
 
+.workHeader {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.workDate {
+  color: var(--page-ink-faint);
+  font-size: calc(0.8rem * var(--type-scale));
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.015em;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
 /* Publication list: [1] Authors, “Title”, year. (note) [arxiv] */
 .pubList {
   list-style: none;

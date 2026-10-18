@@ -260,7 +260,10 @@ export default function Home(): ReactNode {
               <ul className={styles.workList}>
                 {teaching.map((item) => (
                   <li key={item.title} className={styles.workItem}>
-                    <h3 className={styles.workTitle}>{item.title}</h3>
+                    <div className={styles.workHeader}>
+                      <h3 className={styles.workTitle}>{item.title}</h3>
+                      <span className={styles.workDate}>{item.date}</span>
+                    </div>
                     <p className={styles.workDescription}>{item.description}</p>
                   </li>
                 ))}
