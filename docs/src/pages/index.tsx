@@ -5,6 +5,7 @@ import {EnvelopeSimpleIcon} from '@phosphor-icons/react/EnvelopeSimple';
 import {GithubLogoIcon} from '@phosphor-icons/react/GithubLogo';
 import {LinkedinLogoIcon} from '@phosphor-icons/react/LinkedinLogo';
 import {FileTextIcon} from '@phosphor-icons/react/FileText';
+import {BriefcaseIcon} from '@phosphor-icons/react/Briefcase';
 import {BrandyIcon} from '@phosphor-icons/react/Brandy';
 import {CoffeeIcon} from '@phosphor-icons/react/Coffee';
 import {CatIcon} from '@phosphor-icons/react/Cat';
@@ -34,6 +35,7 @@ import {
   asideItems,
   socialLinks,
   resumeUrl,
+  portfolioUrl,
   research,
   teaching,
   industry,
@@ -170,6 +172,19 @@ export default function Home(): ReactNode {
                   aria-hidden
                 />
                 CV
+              </a>
+              <a
+                href={portfolioUrl}
+                className={styles.sideLink}
+                target="_blank"
+                rel="noopener noreferrer">
+                <BriefcaseIcon
+                  className={styles.linkIcon}
+                  size={16}
+                  weight="duotone"
+                  aria-hidden
+                />
+                Portfolio
               </a>
             </nav>
           </aside>
