@@ -27,19 +27,19 @@ export const bioLead =
   'I am an M.S. student in Computer Science at Columbia University, advised by';
 
 export const bioInterest =
-  'My research focuses on testing and validating AI-generated software changes. I am interested in programming languages, program analysis, and software security.';
+  'I am broadly interested in software engineering, programming languages, and software security. My current research uses testing and program analysis to uncover implicit requirements and check whether AI-generated code changes satisfy them.';
 export const bioVision =
-  'I envision trustworthy AI rearchitecting the very mechanics of human collaboration across the enterprise, expanding what people can imagine, create, and achieve together.';
+  'I envision AI rearchitecting how businesses operate, reshaping how people collaborate, how organizations make decisions, and what individuals can accomplish with limited resources. I am particularly interested in how these changes will redefine the boundaries of the firm.';
 
 /** Career sentence wraps `companyName` / `companyUrl` as a link. */
 export const bioCareerLead =
-  'Before Columbia, I spent more than six years as a software engineer, primarily at';
+  'Before Columbia, I spent more than six years as a software engineer, including more than five years at';
 export const companyName = 'Toss';
 export const companyUrl = 'https://toss.im/en/team';
 export const bioCareerTrail =
   ', a financial super app used by more than half of South Korea’s population.';
 export const bioCareerImpact =
-  'I built production systems for real-time fraud detection, personalized advertising recommendation and inference, and unified multi-model LLM serving, among others.';
+  'At Toss, I worked across backend engineering, machine learning, infrastructure, and big data platforms. I built production systems for real-time fraud detection, personalized advertising, and large language model serving. Working closely with product, risk, and operations teams shaped my interest in how intelligent systems influence organizational decision-making.';
 
 export const asideLead = 'Outside research, I enjoy';
 export const asideItems = [
