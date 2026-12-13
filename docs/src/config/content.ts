@@ -27,19 +27,17 @@ export const bioLead =
   'I am an M.S. student in Computer Science at Columbia University, advised by';
 
 export const bioInterest =
-  'I am broadly interested in software engineering, programming languages, and software security. My current research uses testing and program analysis to uncover implicit requirements and check whether AI-generated code changes satisfy them.';
+  'I am broadly interested in software engineering, programming languages, and software security. My current research focuses on testing and validating AI-generated software changes.';
 export const bioVision =
-  'I envision AI rearchitecting how businesses operate, reshaping how people collaborate, how organizations make decisions, and what individuals can accomplish with limited resources. I am particularly interested in how these changes will redefine the boundaries of the firm.';
+  'I envision AI rearchitecting how businesses operate, reshaping human collaboration, organizational decision-making, and the boundaries of the firm.';
 
 /** Career sentence wraps `companyName` / `companyUrl` as a link. */
 export const bioCareerLead =
-  'Before Columbia, I spent more than six years as a software engineer, including more than five years at';
+  'Before Columbia, I spent over six years as a software engineer, including more than five years at';
 export const companyName = 'Toss';
 export const companyUrl = 'https://toss.im/en/team';
 export const bioCareerTrail =
-  ', a financial super app used by more than half of South Korea’s population.';
-export const bioCareerImpact =
-  'At Toss, I worked across backend engineering, machine learning, infrastructure, and big data platforms. I built production systems for real-time fraud detection, personalized advertising, and large language model serving. Working closely with product, risk, and operations teams shaped my interest in how intelligent systems influence organizational decision-making.';
+  ', one of South Korea’s largest fintech platforms. My work spanned backend engineering, machine learning, infrastructure, and big data platforms.';
 
 export const asideLead = 'Outside research, I enjoy';
 export const asideItems = [

@@ -30,7 +30,6 @@ import {
   companyName,
   companyUrl,
   bioCareerTrail,
-  bioCareerImpact,
   asideLead,
   asideItems,
   socialLinks,
@@ -210,7 +209,6 @@ export default function Home(): ReactNode {
                 </a>
                 {bioCareerTrail}
               </p>
-              <p className={styles.bio}>{bioCareerImpact}</p>
               <p className={styles.aside}>
                 {asideLead}
                 <br />
